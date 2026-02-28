@@ -1,0 +1,59 @@
+{
+  "project": "HIRE.ONE AI Hiring & Onboarding System",
+  "created_at": "2026-02-28T15:06:34Z",
+  "agent_ids": {
+    "resume_parser": "69a30399e7d556f541c6d696",
+    "candidate_scoring": "69a303aa9584b911c261341f",
+    "hire_orchestrator": "69a3041989a7585c804438fa",
+    "interview_scheduler": "69a3041a7dae55a11f83a1cd",
+    "interview_brief": "69a3041aac20172aace0069f",
+    "interview_debrief": "69a3041a7d10af8965e14ad8",
+    "preboarding_sequence": "69a3044c9584b911c2613425",
+    "preread_package": "69a3044cac20172aace006a1",
+    "onboarding_buddy": "69a304723dad68d04a05e740",
+    "pulse_check": "69a3044c89a7585c804438fe",
+    "hr_intelligence": "69a3047221bc5fff54108aca"
+  },
+  "rag_ids": {
+    "company_knowledge_base": "69a30398f572c99c0ffbf88f"
+  },
+  "rag_name": "companyknowledgebaseeqsp",
+  "schedule_ids": {
+    "hr_intelligence_weekly": "69a3047a25d4d77f732f4030"
+  },
+  "schedules": {
+    "hr_intelligence_weekly": {
+      "schedule_id": "69a3047a25d4d77f732f4030",
+      "agent_id": "69a3047221bc5fff54108aca",
+      "cron_expression": "0 9 * * 1",
+      "timezone": "UTC",
+      "is_active": false,
+      "description": "Every Monday at 9:00 AM UTC"
+    }
+  },
+  "voice_agents": [
+    {"name": "Interview Brief Agent", "agent_id": "69a3041aac20172aace0069f"},
+    {"name": "Interview Debrief Agent", "agent_id": "69a3041a7d10af8965e14ad8"},
+    {"name": "Onboarding Buddy Agent", "agent_id": "69a304723dad68d04a05e740"},
+    {"name": "Pulse Check Agent", "agent_id": "69a3044c89a7585c804438fe"}
+  ],
+  "knowledge_base_agents": [
+    {"name": "Pre-read Package Agent", "agent_id": "69a3044cac20172aace006a1", "rag_id": "69a30398f572c99c0ffbf88f"},
+    {"name": "Onboarding Buddy Agent", "agent_id": "69a304723dad68d04a05e740", "rag_id": "69a30398f572c99c0ffbf88f"}
+  ],
+  "manager_agents": [
+    {
+      "name": "HIRE Orchestrator",
+      "agent_id": "69a3041989a7585c804438fa",
+      "managed_agents": [
+        {"agent_id": "69a30399e7d556f541c6d696", "name": "Resume Parser Agent"},
+        {"agent_id": "69a303aa9584b911c261341f", "name": "Candidate Scoring Agent"}
+      ]
+    }
+  ],
+  "tool_agents": [
+    {"name": "HIRE Orchestrator", "agent_id": "69a3041989a7585c804438fa", "tools": ["GMAIL_SEND_EMAIL", "GMAIL_CREATE_EMAIL_DRAFT"]},
+    {"name": "Interview Scheduler Agent", "agent_id": "69a3041a7dae55a11f83a1cd", "tools": ["GMAIL_SEND_EMAIL", "GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_FIND_FREE_SLOTS", "GOOGLECALENDAR_LIST_EVENTS"]},
+    {"name": "Pre-boarding Sequence Agent", "agent_id": "69a3044c9584b911c2613425", "tools": ["GMAIL_SEND_EMAIL", "GMAIL_CREATE_EMAIL_DRAFT"]}
+  ]
+}

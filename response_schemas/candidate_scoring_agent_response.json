@@ -1,0 +1,20 @@
+{
+  "agent_name": "Candidate Scoring Agent",
+  "agent_id": "69a303aa9584b911c261341f",
+  "description": "Scores candidate JSON against job description on 4 dimensions (skills match, experience relevance, seniority fit, achievement quality), generates fit summary with evidence, outputs shortlist/consider/reject recommendation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_score": "number",
+    "skills_match": "number",
+    "experience_relevance": "number",
+    "seniority_fit": "number",
+    "achievement_quality": "number",
+    "fit_summary": "string",
+    "standout_signals": ["string"],
+    "red_flags": ["string"],
+    "recommendation": "string",
+    "rejection_email_draft": "string"
+  }
+}

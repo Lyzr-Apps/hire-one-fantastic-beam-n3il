@@ -1,0 +1,36 @@
+{
+  "agent_name": "Resume Parser Agent",
+  "agent_id": "69a30399e7d556f541c6d696",
+  "description": "Accepts PDF/Word/LinkedIn/text resumes, extracts and normalizes into structured JSON (name, skills, experience, education, etc.), handles any format gracefully",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "email": "string",
+    "phone": "string",
+    "location": "string",
+    "summary": "string",
+    "work_experience": [
+      {
+        "company": "string",
+        "title": "string",
+        "start_date": "string",
+        "end_date": "string",
+        "description": "string"
+      }
+    ],
+    "education": [
+      {
+        "institution": "string",
+        "degree": "string",
+        "field": "string",
+        "start_date": "string",
+        "end_date": "string"
+      }
+    ],
+    "skills": ["string"],
+    "certifications": ["string"],
+    "languages": ["string"]
+  }
+}

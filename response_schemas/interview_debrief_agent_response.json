@@ -1,0 +1,8 @@
+{
+  "agent_name": "Interview Debrief Agent",
+  "agent_id": "69a3041a7d10af8965e14ad8",
+  "description": "Captures hiring manager's spoken debrief via voice input, transcribes and structures into JSON (impression, strengths, concerns, score, next_step), updates candidate record",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

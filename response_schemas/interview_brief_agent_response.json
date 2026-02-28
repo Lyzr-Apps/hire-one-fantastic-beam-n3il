@@ -1,0 +1,8 @@
+{
+  "agent_name": "Interview Brief Agent",
+  "agent_id": "69a3041aac20172aace0069f",
+  "description": "Generates candidate-specific interview brief (strengths, gaps, 5 tailored questions, specific probes) 30 min before interview, delivers via voice and text",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

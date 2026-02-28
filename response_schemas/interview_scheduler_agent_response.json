@@ -1,0 +1,44 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "69a3041a7dae55a11f83a1cd",
+  "description": "Sends scheduling emails with available slots, creates Google Calendar events on confirmation, sends 24h and 1h reminders to both parties",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "scheduling_status": "string",
+    "candidate_name": "string",
+    "candidate_email": "string",
+    "interviewer_email": "string",
+    "proposed_slots": [
+      {
+        "date": "string",
+        "time": "string",
+        "timezone": "string"
+      }
+    ],
+    "confirmed_slot": "string",
+    "calendar_event_id": "string",
+    "email_sent": "boolean",
+    "reminders_set": "boolean",
+    "message": "string"
+  },
+  "example_response": {
+    "scheduling_status": "sample string",
+    "candidate_name": "sample string",
+    "candidate_email": "sample string",
+    "interviewer_email": "sample string",
+    "proposed_slots": [
+      {
+        "date": "sample string",
+        "time": "sample string",
+        "timezone": "sample string"
+      }
+    ],
+    "confirmed_slot": "sample string",
+    "calendar_event_id": "sample string",
+    "email_sent": false,
+    "reminders_set": false,
+    "message": "sample string"
+  }
+}

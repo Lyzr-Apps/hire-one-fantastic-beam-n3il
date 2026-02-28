@@ -1,0 +1,48 @@
+{
+  "agent_name": "Pre-boarding Sequence Agent",
+  "agent_id": "69a3044c9584b911c2613425",
+  "description": "Manages 14-day email touchpoint sequence (Day 0, 2, 5, 8, 12, 13), drafts all emails, queues each for hiring manager approval, logs sent emails with timestamps",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "role": "string",
+    "start_date": "string",
+    "current_day": "number",
+    "touchpoint_type": "string",
+    "email_subject": "string",
+    "email_body": "string",
+    "status": "string",
+    "sequence_progress": [
+      {
+        "day": "number",
+        "touchpoint": "string",
+        "status": "string",
+        "sent_at": "string"
+      }
+    ],
+    "next_touchpoint": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "role": "sample string",
+    "start_date": "sample string",
+    "current_day": 0,
+    "touchpoint_type": "sample string",
+    "email_subject": "sample string",
+    "email_body": "sample string",
+    "status": "sample string",
+    "sequence_progress": [
+      {
+        "day": 0,
+        "touchpoint": "sample string",
+        "status": "sample string",
+        "sent_at": "sample string"
+      }
+    ],
+    "next_touchpoint": "sample string",
+    "message": "sample string"
+  }
+}

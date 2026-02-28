@@ -1,0 +1,104 @@
+{
+  "agent_name": "HR Intelligence Agent",
+  "agent_id": "69a3047221bc5fff54108aca",
+  "description": "Reads all buddy conversations and check-in data weekly, produces structured pulse report (engagement score, sentiment trend, confusion areas, recommended actions, flags)",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_date": "string",
+    "report_period": "string",
+    "executive_summary": "string",
+    "total_active_onboardees": "number",
+    "average_engagement_score": "number",
+    "engagement_trend": "string",
+    "individual_summaries": [
+      {
+        "employee_name": "string",
+        "days_since_start": "number",
+        "engagement_score": "number",
+        "sentiment": "string",
+        "flags": [
+          "string"
+        ],
+        "key_interactions": "number"
+      }
+    ],
+    "confusion_areas": [
+      "string"
+    ],
+    "sentiment_trends": [
+      {
+        "week": "string",
+        "average_sentiment": "string",
+        "change": "string"
+      }
+    ],
+    "flags_and_alerts": [
+      {
+        "employee_name": "string",
+        "flag_type": "string",
+        "severity": "string",
+        "description": "string"
+      }
+    ],
+    "recommended_actions": [
+      {
+        "priority": "string",
+        "action": "string",
+        "target": "string"
+      }
+    ],
+    "process_improvements": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "report_date": "sample string",
+    "report_period": "sample string",
+    "executive_summary": "sample string",
+    "total_active_onboardees": 0,
+    "average_engagement_score": 0,
+    "engagement_trend": "sample string",
+    "individual_summaries": [
+      {
+        "employee_name": "sample string",
+        "days_since_start": 0,
+        "engagement_score": 0,
+        "sentiment": "sample string",
+        "flags": [
+          "sample string"
+        ],
+        "key_interactions": 0
+      }
+    ],
+    "confusion_areas": [
+      "sample string"
+    ],
+    "sentiment_trends": [
+      {
+        "week": "sample string",
+        "average_sentiment": "sample string",
+        "change": "sample string"
+      }
+    ],
+    "flags_and_alerts": [
+      {
+        "employee_name": "sample string",
+        "flag_type": "sample string",
+        "severity": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "recommended_actions": [
+      {
+        "priority": "sample string",
+        "action": "sample string",
+        "target": "sample string"
+      }
+    ],
+    "process_improvements": [
+      "sample string"
+    ]
+  }
+}

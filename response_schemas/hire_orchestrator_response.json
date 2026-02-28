@@ -1,0 +1,102 @@
+{
+  "agent_name": "HIRE Orchestrator",
+  "agent_id": "69a3041989a7585c804438fa",
+  "description": "Coordinates all stage transitions, routes candidate data to screening sub-agents, maintains continuous JSON record from resume to Day 90, manages retry logic",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "email": "string",
+    "phone": "string",
+    "location": "string",
+    "summary": "string",
+    "work_experience": [
+      {
+        "company": "string",
+        "title": "string",
+        "start_date": "string",
+        "end_date": "string",
+        "description": "string"
+      }
+    ],
+    "education": [
+      {
+        "institution": "string",
+        "degree": "string",
+        "field": "string",
+        "start_date": "string",
+        "end_date": "string"
+      }
+    ],
+    "skills": [
+      "string"
+    ],
+    "certifications": [
+      "string"
+    ],
+    "overall_score": "number",
+    "skills_match": "number",
+    "experience_relevance": "number",
+    "seniority_fit": "number",
+    "achievement_quality": "number",
+    "fit_summary": "string",
+    "standout_signals": [
+      "string"
+    ],
+    "red_flags": [
+      "string"
+    ],
+    "recommendation": "string",
+    "current_stage": "string",
+    "next_action": "string",
+    "rejection_email_draft": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "email": "sample string",
+    "phone": "sample string",
+    "location": "sample string",
+    "summary": "sample string",
+    "work_experience": [
+      {
+        "company": "sample string",
+        "title": "sample string",
+        "start_date": "sample string",
+        "end_date": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "education": [
+      {
+        "institution": "sample string",
+        "degree": "sample string",
+        "field": "sample string",
+        "start_date": "sample string",
+        "end_date": "sample string"
+      }
+    ],
+    "skills": [
+      "sample string"
+    ],
+    "certifications": [
+      "sample string"
+    ],
+    "overall_score": 0,
+    "skills_match": 0,
+    "experience_relevance": 0,
+    "seniority_fit": 0,
+    "achievement_quality": 0,
+    "fit_summary": "sample string",
+    "standout_signals": [
+      "sample string"
+    ],
+    "red_flags": [
+      "sample string"
+    ],
+    "recommendation": "sample string",
+    "current_stage": "sample string",
+    "next_action": "sample string",
+    "rejection_email_draft": "sample string"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "agent_name": "Pre-read Package Agent",
+  "agent_id": "69a3044cac20172aace006a1",
+  "description": "Searches company knowledge base by department/topic tags based on role and seniority, selects max 5 relevant documents, generates one-paragraph context note per document",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "role": "string",
+    "department": "string",
+    "seniority_level": "string",
+    "curated_documents": [
+      {
+        "title": "string",
+        "category": "string",
+        "relevance_score": "number",
+        "context_note": "string",
+        "reading_time_minutes": "number"
+      }
+    ],
+    "total_reading_time": "number",
+    "summary": "string"
+  },
+  "example_response": {
+    "role": "sample string",
+    "department": "sample string",
+    "seniority_level": "sample string",
+    "curated_documents": [
+      {
+        "title": "sample string",
+        "category": "sample string",
+        "relevance_score": 0,
+        "context_note": "sample string",
+        "reading_time_minutes": 0
+      }
+    ],
+    "total_reading_time": 0,
+    "summary": "sample string"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "agent_name": "Onboarding Buddy Agent",
+  "agent_id": "69a304723dad68d04a05e740",
+  "description": "Voice and text assistant available Day 1-90, answers only from company KB (handbook, role docs, wikis, FAQs), maintains 90-day conversation memory, never fabricates answers",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

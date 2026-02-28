@@ -1,0 +1,8 @@
+{
+  "agent_name": "Pulse Check Agent",
+  "agent_id": "69a3044c89a7585c804438fe",
+  "description": "Conducts structured voice check-ins at Day 7, Day 28, Day 90 with specific questions per stage, scores engagement 0-10, detects sentiment, structures responses into JSON",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
